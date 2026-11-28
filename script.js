@@ -139,3 +139,65 @@ document.addEventListener("keydown", function(event) {
     }
 
 });
+
+
+
+
+
+/*Login page*/
+const loginForm = document.getElementById("loginForm");
+
+const loginPassword = document.getElementById("loginPassword");
+
+const togglePassword = document.getElementById("togglePassword");
+
+const loginMessage = document.getElementById("loginMessage");
+
+
+/*Show or hide password*/
+if (togglePassword && loginPassword) {
+
+    togglePassword.addEventListener("click", function() {
+
+        if (loginPassword.type === "password") {
+
+            loginPassword.type = "text";
+
+            togglePassword.textContent = "Hide";
+
+        } else {
+
+            loginPassword.type = "password";
+
+            togglePassword.textContent = "Show";
+
+        }
+
+    });
+
+}
+
+
+/*Login form demo*/
+if (loginForm) {
+
+    loginForm.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+    });
+
+}
+
+
+
+/*Forgot password demo*/
+const forgotPassword = document.getElementById("forgotPassword");
+
+if (forgotPassword) {
+
+    forgotPassword.addEventListener("click", function(event) {
+
+        event.preventDefault();
+    });
+
+}
