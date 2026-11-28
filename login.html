@@ -14,27 +14,40 @@
 
 
   
-    <!--Nav bar-->
-    <nav class="navbar">
+<!--Nav bar-->
+<nav class="navbar">
+    <div class="container nav-content">
 
-        <div class="logo">
-            <a href="index.html">Klinik MindCare</a>
+        <a href="index.html" class="logo">
+
+            <div class="logo-icon">✿</div>
+            <div class="logo-text">
+                Klinik MindCare
+                <span>MINDA ANDA PENTING</span>
+            </div>
+
+        </a>
+
+        <!--Button-->
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi">
+            ☰
+        </button>
+
+        <div class="nav-links" id="navLinks">
+
+            <a href="index.html">Laman Utama</a>
+            <a href="rawatan.html">Perkhidmatan</a>
+            <a href="about.html">Tentang Kami</a>
+            <a href="doktor.html">Pakar Kami</a>
+            <a href="contact.html">Hubungi Kami</a>
+            <a href="login.html">Log masuk</a>
+            <a href="janjitemu.html" class="btn btn-primary">
+                Buat Temu Janji →
+            </a>
+
         </div>
-
-        <button id="menuToggle" class="menu-toggle">☰</button>
-
-        <ul class="nav-links" id="navLinks">
-
-            <li><a href="index.html">Laman Utama</a></li>
-            <li><a href="rawatan.html">Perkhidmatan</a></li>
-            <li><a href="about.html">Tentang Kami</a></li>
-            <li><a href="doktor.html">Pakar Kami</a></li>
-            <li><a href="contact.html">Hubungi Kami</a></li>
-            <li><a href="janjitemu.html">Buat Temu Janji</a></li>
-            <li><a href="login.html" class="active">Log masuk</a></li>
-
-        </ul>
-    </nav>
+    </div>
+</nav>
 
 
   
