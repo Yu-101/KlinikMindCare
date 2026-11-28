@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ms">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Buat Temu Janji | Klinik MindCare</title>
+
+    <!--Font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!--CSS-->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+  
+<!--Nav bar-->
+<nav class="navbar">
+    <div class="container nav-content">
+
+        <a href="index.html" class="logo">
+
+            <div class="logo-icon">✿</div>
+            <div class="logo-text">
+                Klinik MindCare
+                <span>MINDA ANDA PENTING</span>
+            </div>
+
+        </a>
+
+        <!--Button-->
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi">
+            ☰
+        </button>
+
+        <div class="nav-links" id="navLinks">
+
+            <a href="index.html">Laman Utama</a>
+            <a href="rawatan.html">Perkhidmatan</a>
+            <a href="about.html">Tentang Kami</a>
+            <a href="doktor.html">Pakar Kami</a>
+            <a href="contact.html">Hubungi Kami</a>
+            <a href="janjitemu.html" class="btn btn-primary">
+                Buat Temu Janji →
+            </a>
+
+        </div>
+    </div>
+</nav>
+
+
+<!--Appointment-janjitemu-->
+
+<section class="appointment" id="appointment">
+
+    <div class="container appointment-content">
+
+        <div class="appointment-info">
+
+            <span class="section-tag">
+                Langkah Pertama
+            </span>
+
+            <h2>
+                Perjalanan menuju kesejahteraan anda bermula di sini.
+            </h2>
+
+            <p>
+                Mengambil langkah pertama mungkin terasa sukar.
+                Kami sedia membantu menjadikan proses ini lebih mudah dan selesa.
+            </p>
+
+            <div class="info-line">
+                📍 Pulau Pinang, Malaysia
+            </div>
+
+            <div class="info-line">
+                ☎ +60 4-000 0000
+            </div>
+
+            <div class="info-line">
+                ✉ klinikmindcare@gmail.com
+            </div>
+
+            <div class="info-line">
+                🕒 Isnin – Sabtu
+            </div>
+        </div>
+
+
+      
+        <!--Form-->
+        <form class="appointment-form" id="appointmentForm">
+
+            <h3>Buat Temu Janji</h3>
+
+            <p class="form-description">
+                Isi maklumat di bawah untuk membuat permohonan temu janji.
+            </p>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label for="fullName">
+                        Nama Penuh
+                    </label>
+
+                    <input
+                        type="text"
+                        id="fullName"
+                        placeholder="Nama anda"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Alamat E-mel
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="anda@example.com"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="phone">
+                        Nombor Telefon
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="+60"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="service">
+                        Perkhidmatan
+                    </label>
+
+                    <select id="service" required>
+
+                        <option value="">
+                            Pilih perkhidmatan
+                        </option>
+
+                        <option>Terapi Individu</option>
+
+                        <option>
+                            Sokongan Stres dan Kebimbangan
+                        </option>
+
+                        <option>Kaunseling Keluarga</option>
+
+                        <option>Konsultasi Psikiatri</option>
+
+                    </select>
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="date">
+                        Tarikh Pilihan
+                    </label>
+
+                    <input
+                        type="date"
+                        id="date"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="time">
+                        Masa Pilihan
+                    </label>
+
+                    <select id="time" required>
+
+                        <option value="">
+                            Pilih masa
+                        </option>
+
+                        <option>07:00</option>
+
+                        <option>08:00</option>
+                      
+                        <option>09:00</option>
+
+                        <option>10:00</option>
+
+                        <option>11:00</option>
+
+                        <option>12:00</option>
+
+                        <option>13:00</option>
+                      
+                        <option>14:00</option>
+
+                        <option>15:00</option>
+
+                        <option>16:00</option>
+
+                    </select>
+                </div>
+
+
+                <div class="form-group full">
+
+                    <label for="message">
+                        Catatan Tambahan (Pilihan)
+                    </label>
+
+                    <textarea
+                        id="message"
+                        placeholder="Maklumat tambahan yang ingin anda kongsikan..."
+                    ></textarea>
+
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Hantar Permohonan →
+            </button>
+
+            <p class="form-note">
+                Borang demonstrasi sahaja.
+                Maklumat tidak disimpan atau dihantar.
+            </p>
+
+        </form>
+    </div>
+</section>
+
+
+  
+<!--Popup-->
+<div class="popup-overlay" id="popupOverlay">
+
+    <div class="popup">
+
+        <div class="popup-icon">🌿</div>
+
+        <h2>Terima Kasih!</h2>
+
+        <p id="popupMessage">
+            Permohonan temu janji anda telah disediakan.
+        </p>
+
+        <button class="btn btn-primary" id="closePopup">
+            Kembali ke Laman Web
+        </button>
+
+    </div>
+
+</div>
+
+
+  
+<!--Footer-->
+<footer>
+
+    <div class="container">
+
+        <div class="footer-content">
+
+            <div>
+
+                <div class="logo-text">
+
+                    Klinik MindCare
+
+                    <span>
+                        MINDA ANDA PENTING
+                    </span>
+
+                </div>
+
+                <p>
+                    Sedikit penjagaan untuk minda anda.
+                    Sedikit lebih kasih sayang untuk diri sendiri.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="index.html">Laman Utama</a>
+                <a href="rawatan.html">Perkhidmatan</a>
+                <a href="about.html">Tentang Kami</a>
+                <a href="janjitemu.html">Temu Janji</a>
+                <a href="contact.html">Hubungi Kami</a>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+
+            © 2026 Klinik MindCare oleh Khoo Yu Jing | Hak cipta terpelihara.
+
+        </div>
+    </div>
+</footer>
+
+  
+
+<!--Javascript-->
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
